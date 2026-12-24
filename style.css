@@ -8,3 +8,11 @@
 
 /* Doku WiFi Survey: screenshot in the hero */
 .screen{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 18px 40px rgba(20,30,50,.22);border:1px solid rgba(0,0,0,.08)}
+
+/* 言語の切り替えと、各言語の字 */
+.langs{max-width:1016px;margin:0 auto;padding:18px 0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:12px;border-top:1px solid #ced9d2}.langs+.site-footer{border-top:0;padding-top:8px}.langs span{font-weight:750;padding:7px 0;color:var(--accent)}.landing .langs{max-width:1208px}@media(max-width:1088px){.langs{margin:0 36px}}@media(max-width:1280px){.landing .langs{margin:0 36px}}@media(max-width:650px){.langs,.landing .langs{margin:0 20px}}
+:root:lang(zh-Hans){font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif}:root:lang(zh-Hant){font-family:"Microsoft JhengHei UI","PingFang TC","Noto Sans TC",system-ui,sans-serif}:root:lang(ko){font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all}:root:lang(en),:root:lang(de),:root:lang(fr),:root:lang(es),:root:lang(pt),:root:lang(it),:root:lang(nl),:root:lang(pl),:root:lang(tr),:root:lang(vi){font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.65}
+:root:not(:lang(ja)) .hero-copy h1{font-size:clamp(30px,3.4vw,44px);line-height:1.25}
+
+/* 言語の一覧：ほかの言語のページでも、その言語の文字が崩れない書体で */
+.langs [lang="en"],.langs [lang="it"],.langs [lang="nl"],.langs [lang="vi"],.langs [lang="pl"],.langs [lang="tr"],.langs [lang="de"],.langs [lang="fr"],.langs [lang="es"],.langs [lang="pt-BR"]{font-family:"Segoe UI",system-ui,sans-serif}
